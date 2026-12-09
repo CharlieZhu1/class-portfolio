@@ -216,6 +216,12 @@ Don’t change any HTML files. */
     box-shadow: 0 8px 18px rgba(36, 28, 22, 0.08);
 }
 
+a.project-link:link,
+a.project-link:visited {
+    text-decoration: none;
+    color: inherit;
+}
+
 /* AI prompt: In style.css only, make the #projects section use CSS Grid. 
 Keep it as one column on mobile, then switch to two columns at 768px and wider 
 with a 1rem gap. Keep the #projects heading on its own row above the project cards. 

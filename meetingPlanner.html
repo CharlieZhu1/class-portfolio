@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charlie</title>
+    <meta name="description" content="Charlie is a computer science student at Michigan State University.">
+    <meta name="author" content="Charlie">
+    <link rel="stylesheet" href="styles.css">
+    <script src="theme.js" defer></script>
+    <script src="https://unpkg.com/scrollreveal" defer></script>
+    <script src="scrollReveal.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="#intro">Charlie</a>
+        <button type="button" id="theme-toggle" hidden>Dark mode</button>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="intro">
+            <h1>Meeting Planner</h1>
+        </section>
+        <section>
+            <p>This is a project I have done for CSE 477. It is a real-time group scheduling web application designed
+                to help a group of people find a meeting time that works for everyone. Users can create events, invite 
+                participants, mark their availabilities on an interactive calender, view other people's availabilities
+                in real-time, and see which time slots have the most overlap to decide the best time to meet. 
+            </p>
+        </section>
+
+        <section id="problem">
+            <h2>Problem</h2>
+            <p>
+                Scheduling a meeting with several people can be difficult when everyone in the group has different availability.
+                Without a meeting planner, the group would need to frequently send messages in the group chat to compare everyone's 
+                availabilities to find a time that works for everyone. This can be time-consuming and inefficient. 
+            </p>
+        </section>
+
+        <section id="solution">
+            <h2>Solution</h2>
+            <p>Creating a web application that allows users to mark their availabilities on an interactive calender in real-time 
+                so that they can easily decide the best time to meet by finding the time slot with the most overlap. 
+            </p>
+        </section>
+
+        <section id="process">
+            <h2>Process</h2>
+            <p>
+                I first focused on the basic user flow. 
+                <ol>
+                    <li> A user can create an account and login to the application. </li>
+                    <li> A user can create an event and invite participants. </li>
+                    <li> A user can view and open the events they have created and they are invited to. </li>
+                </ol>
+                After that, I focused on the the event page, which features an interactive calender ranging from the starting time to 
+                the ending time of the event. 
+                <ol>
+                    <li> The user can click and drag across the grid to mark their availability. </li>
+                    <li> There are three availability type: "available", "maybe", and "unavailable", each one with a different color. </li>
+                    <li> "available" is represented by green, and when there are multiple users marking a cell as "available", the color of 
+                        the green becomes darker. </li>
+                    <li> The user can see the changes other users make on the calender immediately through read-time synchronization. </li>
+                </ol> 
+            </p>
+        </section>
+
+        <section id="technical-implementation">
+            <h2>Technical Implementation</h2>
+            <p>
+                The frontend was implemented using HTML, CSS and JavaScript. The backend was implemented using Python and Flask with MySQL 
+                for the database. 
+                <br>
+                <br>
+                The real-time synchronization was implemented by Flask-SocketIO/WebSockets so that everyone can see the changes other users
+                make in real-time. 
+                The application was containerized using Docker and deployed using Google Cloud Run. 
+            </p>
+        </section>
+
+        <section id="challenges">
+            <h2>Challenges</h2>
+            <p>
+                The first challenge I faced was implementing the click and drag functionality on the calender. It was very difficult to 
+                write the function that does the calculation to determine the cells it should mark as the user drags the mouse. 
+                <br>
+                <br>
+                The second challenge was the real-time synchronization. It was difficult to learn how to use Flask-SocketIO to keep the 
+                data synchronized between multiple users. And it not only needed to synchronize the availability cells but also the best 
+                meeting time. 
+            </p>
+        </section>
+
+        <section id="results">
+            <h2>Results</h2>
+            <p>
+                In the end, I was able to implement the application with the features I wanted. It allows multiple users to coordinate 
+                their schedules through a single shared interface.They can easily mark their availabilities through dragging and clicking 
+                on the calender, and they can identify the best time to meet by finding cells with the darkest green or referencing the 
+                best meeting time displayed on the page. 
+            </p>
+        </section>
+
+        <section id="learned">
+            <h2>What I Learned</h2>
+            <p>
+                This project was a great learning experience for me. I learned how to build a complete full-stack application from scratch, 
+                including authentication, database design, interactive frontend behavior, real-time synchronization and cloud deployment. 
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2026 Charlie</p>
+    </footer>
+</body>
+</html>
