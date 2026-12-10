@@ -243,6 +243,14 @@ address {
     font-size: 1.125rem;
 }
 
+.result-image {
+    width: 100%;
+}
+
+.box-result-image {
+    width: 100%;
+}
+
 footer {
     margin-top: 2.6rem;
     padding-top: 1rem;
@@ -288,6 +296,14 @@ footer p {
     /* Make the profile wider in tablet layout */
     .profile {
         width: 20rem;
+    }
+
+    .result-image {
+        width: 90%;
+    }
+    
+    .box-result-image {
+        width: 80%;
     }
 }
 
@@ -337,6 +353,14 @@ footer p {
     .profile {
         width: 22rem;
     }
+
+    .result-image {
+        width: 85%;
+    }
+    
+    .box-result-image {
+        width: 60%;
+    }
 }
 
 @media (min-width: 1280px) {
@@ -353,6 +377,14 @@ footer p {
     .profile {
         width: 24rem;
     }
+
+    .result-image {
+        width: 83%;
+    }
+    
+    .box-result-image {
+        width: 55%;
+    }
 }
 
 @media (min-width: 1440px) {
@@ -368,5 +400,13 @@ footer p {
 
     .profile {
         width: 26rem;
+    }
+
+    .result-image {
+        width: 80%;
+    }
+    
+    .box-result-image {
+        width: 50%;
     }
 }

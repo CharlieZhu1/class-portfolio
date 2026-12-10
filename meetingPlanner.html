@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charlie</title>
+    <title>Meeting Planner</title>
     <meta name="description" content="Charlie is a computer science student at Michigan State University.">
     <meta name="author" content="Charlie">
     <link rel="stylesheet" href="styles.css">
@@ -13,13 +13,13 @@
 </head>
 <body>
     <header>
-        <a href="#intro">Charlie</a>
+        <a href="index.html">Charlie</a>
         <button type="button" id="theme-toggle" hidden>Dark mode</button>
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -55,21 +55,23 @@
             <h2>Process</h2>
             <p>
                 I first focused on the basic user flow. 
-                <ol>
-                    <li> A user can create an account and login to the application. </li>
-                    <li> A user can create an event and invite participants. </li>
-                    <li> A user can view and open the events they have created and they are invited to. </li>
-                </ol>
+            </p>
+            <ol>
+                <li> A user can create an account and login to the application. </li>
+                <li> A user can create an event and invite participants. </li>
+                <li> A user can view and open the events they have created and they are invited to. </li>
+            </ol>
+            <p>
                 After that, I focused on the the event page, which features an interactive calender ranging from the starting time to 
                 the ending time of the event. 
-                <ol>
-                    <li> The user can click and drag across the grid to mark their availability. </li>
-                    <li> There are three availability type: "available", "maybe", and "unavailable", each one with a different color. </li>
-                    <li> "available" is represented by green, and when there are multiple users marking a cell as "available", the color of 
-                        the green becomes darker. </li>
-                    <li> The user can see the changes other users make on the calender immediately through read-time synchronization. </li>
-                </ol> 
             </p>
+            <ol>
+                <li> The user can click and drag across the grid to mark their availability. </li>
+                <li> There are three availability type: "available", "maybe", and "unavailable", each one with a different color. </li>
+                <li> "available" is represented by green, and when there are multiple users marking a cell as "available", the color of 
+                    the green becomes darker. </li>
+                <li> The user can see the changes other users make on the calender immediately through read-time synchronization. </li>
+            </ol> 
         </section>
 
         <section id="technical-implementation">
@@ -105,6 +107,15 @@
                 their schedules through a single shared interface.They can easily mark their availabilities through dragging and clicking 
                 on the calender, and they can identify the best time to meet by finding cells with the darkest green or referencing the 
                 best meeting time displayed on the page. 
+            </p>
+
+            <img class="result-image" src="images/meeting-planner-result.png" alt="Meeting Planner">
+
+            <p>
+                The page on the left is the first user, who's available on Tuesday and Wednesday, and maybe available on Thursday, Friday 
+                and Saturday. The page on the right is the second user, who's available on Wednesday, Thursday and Friday, maybe available 
+                on Tuesday, and unavailable on Saturday. Wednesday is the day both of them are available, so it has the darkest green and is 
+                the best time to meet. 
             </p>
         </section>
 

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparty in a Box</title>
+    <meta name="description" content="Charlie is a computer science student at Michigan State University.">
+    <meta name="author" content="Charlie">
+    <link rel="stylesheet" href="styles.css">
+    <script src="theme.js" defer></script>
+    <script src="https://unpkg.com/scrollreveal" defer></script>
+    <script src="scrollReveal.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html">Charlie</a>
+        <button type="button" id="theme-toggle" hidden>Dark mode</button>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="intro">
+            <h1>Sparty in a Box</h1>
+        </section>
+
+        <section>
+            <p>
+                This is a project I have done for CSE 335. It's a C++ desktop animation and mechanical project built with wxWidgets. 
+                The project combines a keyframe-based animation system with a simulated jack-in-the-box machine made from interconnected 
+                mechanical components.
+                <br>
+                <br>
+                The machine begins with a hand crank. As the crank rotates, motion travels through shafts, pulleys, belts and a cam. When the 
+                cam reaches its trigger position, the lid opens and Sparty springs out of the box.
+            </p>
+        </section>
+
+        <section id="goal">
+            <h2>Goal</h2>
+            <p>
+                The goal of the project was to create a mechanical animation system object oriented design principles. Instead of manually 
+                animating every part of the machine, I needed to create reusable components that could communicate with one another. Rotating
+                one component needed to automatically affect the components it was connected to, allowing the machine to behave as one system. 
+                The machine also needed to integrate an existing timeline animation system so its position and animation could be controlled 
+                along side other animated objects. 
+            </p>
+        </section>
+
+        <section id="solution">
+            <h2>Solution</h2>
+            <p>
+                I built the machine from reusable components such as cranks, shafts, pulleys, belts and cams. Each component has its own class. 
+                The rotational motion starts from the crank and propagates through the connected components. As everything rotates, eventually, the 
+                cam will reach the correct position, which causes the key to drop to open the box, and then Sparty jumps out of the box.
+            </p>
+        </section>
+
+        <section id="process">
+            <h2>Process</h2>
+            <p>
+                I started by creating a class for each component. Each class was responsible for its own behavior and visual representation. The 
+                components were then connected through a rotation source-and-sink system so that rotation could propagate through the machine. For 
+                example: 
+                <br>
+            </p>
+            <ol>
+                <li> The hand crank is rotated. </li>
+                <li> The crank then transfers the rotation to the shaft. </li>
+                <li> The shaft rotates a pulley, which rotates a another pulley through a belt. </li>
+                <li> The other set of pulleys are rotated through a shaft that connects them. </li>
+                <li> The cam is rotated and when it reaches the trigger position, the key drops to open the box. </li>
+            </ol>
+            <p>
+                After implementing the mechanical system, I integrated the machine into the application's timeline animation system. Then I connected 
+                the machine to the timeline so that its position and animation state could change according ot the current animation frame. 
+            </p>
+            
+        </section>
+
+        <section id="technical-implementation">
+            <h2>Technical Implementation</h2>
+            <p>
+                This project was built with C++ and wxWidgets for the desktop graphical interface and CMake for building the application. the codebase 
+                is divided into separate modules for the animation application, the mechanical machine system, the stand alone machine demo, and 
+                automated tests. 
+                <br>
+                <br>
+                It also uses several object-oriented design patterns. Factory classes handle construction of complex machine configurations, an Observer 
+                pattern keeps views synchronized with the application model, and an Adapter allows the machine system to work with the interface expected 
+                by the larger animation application. 
+            </p>
+        </section>
+
+        <section id="challenges">
+            <h2>Challenges</h2>
+            <p>
+                One of the most challenging parts of the project was to make rotation move correctly. The crank doesn't directly control every moving part.
+                Instead, each component must receive rotation from another component, update itself, and pass the resulting rotation to the next component. 
+                For example, rotating the crank may cause the shaft to rotate, which rotates a pulley, which transfers motion through a belt to another pulley, 
+                which then rotates another shaft and then eventually the cam. This becomes more complicated when pulleys have different sizes because their 
+                rotations can't simply be copied. The rotation needs to be adjusted according to the relationship between the pulley sizes. 
+            </p>
+        </section>
+
+        <section id="results">
+            <h2>Results</h2>
+            <p>
+                The final system creates a complete animated mechanical machine from the reusable components. Turning the crank causes rotation to propagate 
+                through the other components of the machine and triggers the key to drop and Sparty to jump out of the box. 
+                <br>
+
+                <img class="box-result-image" src="images/box-result-2.gif" alt="Sparty in a Box">
+                
+                <br>
+                The system is also embedded into the keyframe animation application and synchronized with the rest of the scene. 
+                <br>
+                <img class="box-result-image" src="images/box-result.gif" alt="Sparty in a Box">
+            </p>
+            
+        </section>
+
+        <section id="learned">
+            <h2>What I Learned</h2>
+            <p>
+                This project helped me gain more experience with object-oriented design principles and designing larger C++ programs. 
+                It also helped me improve my problem-solving skills and my ability to debug complex systems. I learned how to 
+                communicate between the different parts and make sure each part is responsible for its own behavior. I also understood 
+                why software architecture becomes increasingly important as a program grows larger. 
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2026 Charlie</p>
+    </footer>
+</body>
+</html>
