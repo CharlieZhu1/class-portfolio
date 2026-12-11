@@ -1,0 +1,26 @@
+Styled the project cards layout
+Prompt: In style.css only, make the #projects section use CSS Grid. 
+Keep it as one column on mobile, then switch to two columns at 768px and wider 
+with a 1rem gap. Keep the #projects heading on its own row above the project cards. 
+Don’t change any HTML files.
+
+Styled the layout of the about section
+Prompt: In style.css only, make the About section use Grid on larger screens. 
+Keep it stacked on mobile, then at 1024px and wider put the profile picture 
+and the About text side by side with some space between them. Align them at 
+the top so it still looks good even if the text is taller than the image. 
+Don’t change any HTML files.
+
+Implemented the Dark mode button
+Prompt: Add a Dark mode button at the top right of the page. When clicking on it,
+the color theme of the website should change to dark mode, and when clicked again,
+it switches back to light mode. 
+
+The profile picture was taken by myself. The result images for the project case studies 
+are screenshots of the application. The gifs for sparty in a box project are created with 
+the help of AI. 
+
+I passed the repos of the projects to AI and asked it to summarize them for me, 
+but I only used the summaries as a reference and wrote the project case studies 
+mostly on my own. 
+
