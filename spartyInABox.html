@@ -44,11 +44,11 @@
         <section id="goal">
             <h2>Goal</h2>
             <p>
-                The goal of the project was to create a mechanical animation system object oriented design principles. Instead of manually 
+                The goal of the project was to create a mechanical animation system using object oriented design principles. Instead of manually 
                 animating every part of the machine, I needed to create reusable components that could communicate with one another. Rotating
                 one component needed to automatically affect the components it was connected to, allowing the machine to behave as one system. 
-                The machine also needed to integrate an existing timeline animation system so its position and animation could be controlled 
-                along side other animated objects. 
+                The machine also needed to integrate with an existing timeline animation system so its position and animation could be controlled 
+                alongside other animated objects. 
             </p>
         </section>
 
@@ -72,13 +72,13 @@
             <ol>
                 <li> The hand crank is rotated. </li>
                 <li> The crank then transfers the rotation to the shaft. </li>
-                <li> The shaft rotates a pulley, which rotates a another pulley through a belt. </li>
+                <li> The shaft rotates a pulley, which rotates another pulley through a belt. </li>
                 <li> The other set of pulleys are rotated through a shaft that connects them. </li>
                 <li> The cam is rotated and when it reaches the trigger position, the key drops to open the box. </li>
             </ol>
             <p>
                 After implementing the mechanical system, I integrated the machine into the application's timeline animation system. Then I connected 
-                the machine to the timeline so that its position and animation state could change according ot the current animation frame. 
+                the machine to the timeline so that its position and animation state could change according to the current animation frame. 
             </p>
             
         </section>
@@ -86,7 +86,7 @@
         <section id="technical-implementation">
             <h2>Technical Implementation</h2>
             <p>
-                This project was built with C++ and wxWidgets for the desktop graphical interface and CMake for building the application. the codebase 
+                This project was built with C++ and wxWidgets for the desktop graphical interface and CMake for building the application. The codebase 
                 is divided into separate modules for the animation application, the mechanical machine system, the stand alone machine demo, and 
                 automated tests. 
                 <br>
