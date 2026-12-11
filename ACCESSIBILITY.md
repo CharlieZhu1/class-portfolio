@@ -4,9 +4,12 @@ This document records the accessibility audit of my portfolio site.
 
 ## Audit summary
 
-The tool I used for the audit is PageSpeed Insights. My portfolio received an accessibility score of 100.
+The tool I used for the audit is PageSpeed Insights. My portfolio received an accessibility score of 100 for both 
+mobile and desktop.
 
-![Screenshot of the accessibility score.](images/accessibility-audit.png)
+![Screenshot of the accessibility score for mobile.](images/page-speed-mobile.png)
+
+![Screenshot of the accessibility score for desktop.](images/page-speed-desktop.png)
 
 ## Findings
 

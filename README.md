@@ -9,6 +9,7 @@ This portfolio site contains a short introduction to me, the projects I have wor
 Clone the repository, and then open `index.html` in a browser. 
 
 ## Live Site
+[https://charliezhu-portfolio-final-project.netlify.app/](https://charliezhu-portfolio-final-project.netlify.app/)
 
 ## Projects
 I still don't have any work experience yet, so all the projects are from my previous classes. The summaries of three projects are included on the portfolio site. 
